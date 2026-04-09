@@ -1,5 +1,3 @@
-Read me 
-
 Khi tải ứng dụng web 
 
 Tính năng gửi mail xác nhận 
