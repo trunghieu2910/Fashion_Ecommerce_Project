@@ -1,1 +1,4 @@
 Web_Project4/dist
+.env
+.env.local
+.idea
