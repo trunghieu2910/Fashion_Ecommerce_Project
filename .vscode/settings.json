@@ -1,0 +1,21 @@
+{
+    "java.project.sourcePaths": [
+        "Web_Project4\\src\\main\\java"
+    ],
+    "java.project.referencedLibraries": [
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\angus-mail-2.0.2.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jackson-databind-2.17.0.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jaxb-api-2.1.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jakarta.mail-api-2.1.3.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jakarta.mail-2.0.1.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jackson-annotations-2.17.0.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jakarta.activation-2.0.1.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jakarta.servlet-api-6.0.0.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jakarta.activation-api-2.1.3.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\angus-activation-2.0.1.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\mssql-jdbc-12.6.1.jre11.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jakarta.servlet.jsp.jstl-api-2.0.0.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jackson-core-2.17.0.jar",
+        "d:\\Hieu\\Fashion_Ecommerce_Project\\Web_Project4\\lib\\jakarta.servlet.jsp.jstl-2.0.0.jar"
+    ]
+}
