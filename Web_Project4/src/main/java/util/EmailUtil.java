@@ -15,8 +15,13 @@ public class EmailUtil {
     public static void sendEmail(String to, String subject, String content)
             throws MessagingException {
 
-        final String fromEmail = "trunghieu291005@gmail.com";
-        final String password = "hilucmerqamzmyxn"; // App Password từ Google
+        final String fromEmail = System.getenv("PRJ301_MAIL_FROM_EMAIL");
+        final String password = System.getenv("PRJ301_MAIL_APP_PASSWORD");
+
+        if (fromEmail == null || fromEmail.isBlank()
+                || password == null || password.isBlank()) {
+            throw new MessagingException("Missing email secrets: PRJ301_MAIL_FROM_EMAIL and/or PRJ301_MAIL_APP_PASSWORD");
+        }
 
         Properties props = new Properties();
         props.put("mail.smtp.host", "smtp.gmail.com");

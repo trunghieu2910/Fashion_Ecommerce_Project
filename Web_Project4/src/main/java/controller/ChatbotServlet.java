@@ -33,15 +33,20 @@ public class ChatbotServlet extends HttpServlet {
     @Override
     public void init() throws ServletException {
         try {
-            Properties p = new Properties();
-            InputStream is = getServletContext()
-                    .getResourceAsStream("/WEB-INF/ConnectDB.properties");
+            API_KEY = System.getenv("PRJ301_GEMINI_API_KEY");
 
-            p.load(is);
-            API_KEY = p.getProperty("gemini_api_key");
+            if (API_KEY == null || API_KEY.isBlank()) {
+                Properties p = new Properties();
+                InputStream is = getServletContext()
+                        .getResourceAsStream("/WEB-INF/ConnectDB.properties");
+                if (is != null) {
+                    p.load(is);
+                    API_KEY = p.getProperty("gemini_api_key");
+                }
+            }
 
             if (API_KEY == null || API_KEY.isEmpty()) {
-                throw new ServletException("Gemini API key not found!");
+                throw new ServletException("Gemini API key not found. Set PRJ301_GEMINI_API_KEY environment variable.");
             }
 
             System.out.println("Gemini API loaded successfully");
